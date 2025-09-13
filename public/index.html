@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Bingo — Visualizador</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        :root {
+            --bg: #0b1220;
+            --bg-soft: #111a2e;
+            --card: #0f172a;
+            --muted: #94a3b8;
+            --text: #e2e8f0;
+            --accent: #22d3ee;
+            /* ciano */
+            --success: #22c55e;
+            /* verde */
+            --warning: #f59e0b;
+            /* dourado */
+            --violet: #a78bfa;
+            /* roxo */
+            --danger: #ef4444;
+            /* vermelho */
+            --border: #1f2937;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 24px;
+            background: radial-gradient(1200px 600px at 20% -10%, #0e1a34 0%, var(--bg) 40%) fixed;
+            color: var(--text);
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Arial, sans-serif;
+        }
+
+        h1 {
+            margin: 0 0 16px;
+            letter-spacing: 0.3px;
+        }
+
+        section.controls {
+            background: var(--bg-soft);
+            border: 1px solid var(--border);
+            padding: 16px;
+            border-radius: 12px;
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            flex-wrap: wrap;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+        }
+
+        label {
+            color: var(--muted);
+        }
+
+        input[type=number] {
+            background: var(--card);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 10px 12px;
+            width: 120px;
+            outline: none;
+        }
+
+        input[type=number]::-webkit-outer-spin-button,
+        input[type=number]::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+
+        button {
+            background: linear-gradient(180deg, #0ea5e9, #0369a1);
+            border: none;
+            color: white;
+            padding: 10px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            box-shadow: 0 6px 16px rgba(14, 165, 233, .35);
+        }
+
+        button:hover {
+            filter: brightness(1.05);
+        }
+
+        button.secondary {
+            background: linear-gradient(180deg, #374151, #111827);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, .35);
+        }
+
+        .status {
+            margin: 12px 0 0;
+            color: var(--muted);
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* grid de cartelas */
+        .grid {
+            margin-top: 18px;
+            display: grid;
+            gap: 16px;
+        }
+
+        @media (min-width: 500px) {
+            .grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 900px) {
+            .grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1280px) {
+            .grid {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+        }
+
+        .card header {
+            padding: 10px 12px;
+            font-weight: 700;
+            color: white;
+            background: linear-gradient(90deg, var(--accent), transparent 60%);
+            border-bottom: 1px solid var(--border);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        thead th {
+            font-size: 12px;
+            letter-spacing: 1px;
+            color: #cbd5e1;
+            padding: 6px 4px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        tbody td {
+            text-align: center;
+            padding: 8px 6px;
+            border-bottom: 1px solid var(--border);
+            color: var(--text);
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        td.marked {
+            color: var(--accent);
+            font-weight: 800;
+            text-shadow: 0 0 10px rgba(34, 211, 238, .35);
+        }
+
+        /* toast / alert */
+        #toast-container {
+            position: fixed;
+            top: 16px;
+            right: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 9999;
+        }
+
+        .toast {
+            background: var(--bg-soft);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-left-width: 6px;
+            padding: 12px 14px;
+            border-radius: 10px;
+            min-width: 280px;
+            max-width: 420px;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, .45);
+            animation: slideIn .25s ease-out;
+        }
+
+        .toast.line {
+            border-left-color: var(--success);
+        }
+
+        .toast.col {
+            border-left-color: var(--violet);
+        }
+
+        .toast.full {
+            border-left-color: var(--warning);
+        }
+
+        .toast strong {
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-6px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .toast .small {
+            color: var(--muted);
+            font-size: 12px;
+            margin-top: 4px;
+        }
+
+        .foot {
+            margin-top: 14px;
+            font-size: 12px;
+            color: var(--muted);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>🎲 Bingo — Visualizador</h1>
+
+    <section class="controls">
+        <label for="numero">Pedra (1–75):</label>
+        <input id="numero" type="number" min="1" max="75" />
+        <button id="btnMarcar">Marcar</button>
+        <button id="btnReset" class="secondary">Reset (visual)</button>
+        <div class="status">
+            <span id="msg"></span>
+            <span id="foundIn"></span>
+            <span id="bestCard"></span>
+        </div>
+    </section>
+
+    <div class="grid" id="cartelas"></div>
+
+    <!-- container de toasts -->
+    <div id="toast-container"></div>
+
+    <div class="foot">Dica: digite a pedra e pressione Enter.</div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

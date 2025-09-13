@@ -1,0 +1,472 @@
+[
+  {
+    "cartela": 3724,
+    "colunas": [
+      "B",
+      "I",
+      "N",
+      "G",
+      "O"
+    ],
+    "numeros": {
+      "linha_1": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "linha_2": [
+        null,
+        null,
+        null,
+        48,
+        64
+      ],
+      "linha_3": [
+        null,
+        26,
+        "FREE",
+        50,
+        66
+      ],
+      "linha_4": [
+        null,
+        29,
+        43,
+        null,
+        72
+      ],
+      "linha_5": [
+        null,
+        30,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "cartela": 7017,
+    "colunas": [
+      "B",
+      "I",
+      "N",
+      "G",
+      "O"
+    ],
+    "numeros": {
+      "linha_1": [
+        1,
+        19,
+        34,
+        null,
+        null
+      ],
+      "linha_2": [
+        4,
+        null,
+        null,
+        48,
+        null
+      ],
+      "linha_3": [
+        null,
+        null,
+        "FREE",
+        null,
+        null
+      ],
+      "linha_4": [
+        null,
+        26,
+        43,
+        null,
+        null
+      ],
+      "linha_5": [
+        null,
+        28,
+        44,
+        59,
+        null
+      ]
+    }
+  },
+  {
+    "cartela": 4867,
+    "colunas": [
+      "B",
+      "I",
+      "N",
+      "G",
+      "O"
+    ],
+    "numeros": {
+      "linha_1": [
+        1,
+        19,
+        31,
+        null,
+        null
+      ],
+      "linha_2": [
+        null,
+        null,
+        39,
+        50,
+        62
+      ],
+      "linha_3": [
+        10,
+        null,
+        "FREE",
+        null,
+        63
+      ],
+      "linha_4": [
+        null,
+        null,
+        null,
+        null,
+        71
+      ],
+      "linha_5": [
+        null,
+        28,
+        44,
+        59,
+        null
+      ]
+    }
+  },
+  {
+    "cartela": 7353,
+    "colunas": [
+      "B",
+      "I",
+      "N",
+      "G",
+      "O"
+    ],
+    "numeros": {
+      "linha_1": [
+        1,
+        null,
+        32,
+        50,
+        63
+      ],
+      "linha_2": [
+        null,
+        22,
+        35,
+        52,
+        65
+      ],
+      "linha_3": [
+        null,
+        null,
+        "FREE",
+        null,
+        null
+      ],
+      "linha_4": [
+        null,
+        26,
+        43,
+        null,
+        72
+      ],
+      "linha_5": [
+        null,
+        27,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "cartela": 7561,
+    "colunas": [
+      "B",
+      "I",
+      "N",
+      "G",
+      "O"
+    ],
+    "numeros": {
+      "linha_1": [
+        3,
+        null,
+        34,
+        null,
+        64
+      ],
+      "linha_2": [
+        4,
+        19,
+        35,
+        48,
+        65
+      ],
+      "linha_3": [
+        null,
+        null,
+        "FREE",
+        54,
+        66
+      ],
+      "linha_4": [
+        null,
+        null,
+        null,
+        null,
+        70
+      ],
+      "linha_5": [
+        null,
+        26,
+        41,
+        60,
+        71
+      ]
+    }
+  },
+  {
+    "cartela": 3716,
+    "colunas": [
+      "B",
+      "I",
+      "N",
+      "G",
+      "O"
+    ],
+    "numeros": {
+      "linha_1": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "linha_2": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "linha_3": [
+        null,
+        null,
+        "FREE",
+        null,
+        null
+      ],
+      "linha_4": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "linha_5": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "cartela": 4810,
+    "colunas": [
+      "B",
+      "I",
+      "N",
+      "G",
+      "O"
+    ],
+    "numeros": {
+      "linha_1": [
+        1,
+        16,
+        null,
+        46,
+        null
+      ],
+      "linha_2": [
+        3,
+        19,
+        34,
+        50,
+        66
+      ],
+      "linha_3": [
+        null,
+        null,
+        "FREE",
+        null,
+        72
+      ],
+      "linha_4": [
+        8,
+        null,
+        35,
+        54,
+        null
+      ],
+      "linha_5": [
+        null,
+        30,
+        null,
+        57,
+        75
+      ]
+    }
+  },
+  {
+    "cartela": 1595,
+    "colunas": [
+      "B",
+      "I",
+      "N",
+      "G",
+      "O"
+    ],
+    "numeros": {
+      "linha_1": [
+        null,
+        19,
+        36,
+        52,
+        null
+      ],
+      "linha_2": [
+        4,
+        22,
+        37,
+        null,
+        63
+      ],
+      "linha_3": [
+        8,
+        null,
+        "FREE",
+        57,
+        null
+      ],
+      "linha_4": [
+        null,
+        null,
+        null,
+        59,
+        70
+      ],
+      "linha_5": [
+        null,
+        27,
+        null,
+        60,
+        72
+      ]
+    }
+  },
+  {
+    "cartela": 5770,
+    "colunas": [
+      "B",
+      "I",
+      "N",
+      "G",
+      "O"
+    ],
+    "numeros": {
+      "linha_1": [
+        3,
+        16,
+        34,
+        46,
+        64
+      ],
+      "linha_2": [
+        null,
+        null,
+        null,
+        48,
+        65
+      ],
+      "linha_3": [
+        10,
+        null,
+        "FREE",
+        50,
+        null
+      ],
+      "linha_4": [
+        null,
+        null,
+        41,
+        null,
+        null
+      ],
+      "linha_5": [
+        null,
+        27,
+        43,
+        59,
+        71
+      ]
+    }
+  },
+  {
+    "cartela": 8911,
+    "colunas": [
+      "B",
+      "I",
+      "N",
+      "G",
+      "O"
+    ],
+    "numeros": {
+      "linha_1": [
+        4,
+        19,
+        null,
+        null,
+        62
+      ],
+      "linha_2": [
+        null,
+        null,
+        37,
+        52,
+        64
+      ],
+      "linha_3": [
+        null,
+        22,
+        "FREE",
+        54,
+        66
+      ],
+      "linha_4": [
+        10,
+        null,
+        41,
+        55,
+        null
+      ],
+      "linha_5": [
+        13,
+        28,
+        43,
+        57,
+        72
+      ]
+    }
+  }
+]
